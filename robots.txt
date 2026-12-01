@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yaroslavkiri4ykknifhit-max.github.io/friendly-octo-sniffle/sitemap.xml
